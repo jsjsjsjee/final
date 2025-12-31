@@ -1,0 +1,17 @@
+{% extends 'base.html' %}
+{% block content %}
+
+<section class="projects">
+    <h2>Projects</h2>
+    <ul>
+        {% for project in data.projects %}
+        <li>
+            <strong>{{ project.title }}</strong><br/>
+            {{ project.description }}<br/>
+            <a href="{{ project.link }}" target="_blank" rel="noopener noreferrer">{{ project.link }}</a>
+        </li>
+        {% endfor %}
+    </ul>
+</section>
+
+{% endblock %}

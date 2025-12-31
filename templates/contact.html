@@ -1,0 +1,9 @@
+{% extends 'base.html' %}
+{% block content %}
+<section class="contact">
+    <h2>Contact Me</h2>
+    <p>Email: <a href="mailto:{{ data.contact.email }}">{{ data.contact.email }}</a></p>
+    <p>LinkedIn: <a href="{{ data.contact.linkedin }}" target="_blank">{{ data.contact.linkedin }}</a></p>
+    <p>Contact: <a href="tel:+918140236146">+91 81402 36146</a></p>
+</section>
+{% endblock %}

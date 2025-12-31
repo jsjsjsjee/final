@@ -1,0 +1,133 @@
+/* Dark themed, modern portfolio style */
+
+body {
+    background: #121212;
+    color: #eee;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+header {
+    background-color: #222;
+    padding: 15px 0;
+    text-align: center;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+nav a {
+    color: #0ff;
+    margin: 0 20px;
+    font-weight: 600;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+nav a:hover {
+    color: #0f0;
+}
+
+main {
+    padding: 2em;
+    max-width: 900px;
+    margin: auto;
+}
+
+footer {
+    background: #222;
+    color: #0ff;
+    padding: 1em 0;
+    text-align: center;
+}
+
+.hero {
+    text-align: center;
+    padding: 3em 1em;
+}
+
+#typewriter {
+    font-size: 2.5em;
+    font-weight: 700;
+    color: #0ff;
+    min-height: 50px;
+    margin-bottom: 0.5em;
+}
+
+ul {
+    list-style-type: square;
+}
+
+textarea {
+    width: 100%;
+    background-color: #222;
+    color: #0ff;
+    border: 1px solid #0ff;
+    padding: 10px;
+    font-family: monospace;
+    font-size: 1em;
+    border-radius: 5px;
+    resize: vertical;
+}
+
+button {
+    background-color: #0ff;
+    border: none;
+    color: #121212;
+    padding: 10px 20px;
+    font-weight: bold;
+    cursor: pointer;
+    border-radius: 5px;
+    transition: background-color 0.3s ease;
+}
+
+button:hover {
+    background-color: #0f0;
+}
+.cube-section {
+    text-align: center;
+    margin-top: 50px;
+  }
+  
+  .cube-container {
+    width: 200px;
+    height: 200px;
+    margin: 0 auto;
+    perspective: 800px;
+  }
+  
+  .cube {
+    width: 100%;
+    height: 100%;
+    position: relative;
+    transform-style: preserve-3d;
+    animation: rotate 10s infinite linear;
+  }
+  
+  .face {
+    position: absolute;
+    width: 200px;
+    height: 200px;
+    background: rgba(0, 255, 255, 0.6);
+    border: 2px solid #00ffff;
+    color: #003333;
+    font-weight: bold;
+    font-size: 18px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  
+  .front  { transform: translateZ(100px); }
+  .back   { transform: rotateY(180deg) translateZ(100px); }
+  .right  { transform: rotateY(90deg) translateZ(100px); }
+  .left   { transform: rotateY(-90deg) translateZ(100px); }
+  .top    { transform: rotateX(90deg) translateZ(100px); }
+  .bottom { transform: rotateX(-90deg) translateZ(100px); }
+  
+  @keyframes rotate {
+    from { transform: rotateX(0deg) rotateY(0deg); }
+    to   { transform: rotateX(360deg) rotateY(360deg); }
+  }
+  

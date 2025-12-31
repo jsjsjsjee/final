@@ -1,0 +1,23 @@
+{% extends 'base.html' %}
+{% block content %}
+
+<section class="hero">
+    <h1 id="typewriter"></h1>
+    <p>{{ data.tagline }}</p>
+</section>
+
+<!-- 3D Rotating Cube Section -->
+<section class="cube-section">
+    <div class="cube-container">
+        <div class="cube">
+            <div class="face front"></div>
+            <div class="face back"></div>
+            <div class="face right"></div>
+            <div class="face left"></div>
+            <div class="face top"></div>
+            <div class="face bottom"></div>
+        </div>
+    </div>
+</section>
+
+{% endblock %}

@@ -1,0 +1,24 @@
+{% extends 'base.html' %}
+{% block content %}
+
+<section class="resume">
+    <h2>About Me</h2>
+    <p>{{ data.about }}</p>
+
+    <h2>Education</h2>
+    <p>{{ data.education }}</p>
+
+    <h2>Certificates</h2>
+    
+<ul>
+  {% for cert in data.certificates %}
+    {% if cert.strip() %}
+      <li>{{ cert }}</li>
+    {% endif %}
+  {% endfor %}
+</ul>
+
+    </section>
+
+{% endblock %}
+

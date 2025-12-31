@@ -1,0 +1,81 @@
+{% extends 'base.html' %}
+{% block content %}
+
+<section class="admin-resume">
+    <h2>Edit Introduction and Education</h2>
+    <form method="POST">
+        <label for="about">Introduction/About Me:</label><br/>
+        <textarea name="about" rows="6" cols="60">{{ data.about }}</textarea><br/><br/>
+
+        <label for="education">Education:</label><br/>
+        <textarea name="education" rows="4" cols="60">{{ data.education }}</textarea><br/><br/>
+
+        <label for="certificates">Certificates:</label><br/>
+        <div id="certificates-container">
+            {% if data.certificates_list %}
+                {% for cert in data.certificates_list %}
+                <div class="certificate-item">
+                    <input type="text" name="certificates" value="{{ cert }}" style="width: 300px;" />
+                    <button type="button" class="delete-btn" onclick="deleteCertificate(this)">×</button>
+                </div>
+                {% endfor %}
+            {% else %}
+                <div class="certificate-item">
+                    <input type="text" name="certificates" placeholder="Enter certificate" style="width: 300px;" />
+                    <button type="button" class="delete-btn" onclick="deleteCertificate(this)">×</button>
+                </div>
+            {% endif %}
+        </div>
+        <button type="button" onclick="addCertificate()">Add Certificate</button><br/><br/>
+
+        <button type="submit">Save</button>
+    </form>
+</section>
+
+<style>
+    .certificate-item {
+      display: flex;
+      gap: 10px;
+      margin-bottom: 8px;
+    }
+    .delete-btn {
+      background: none;
+      border: none;
+      font-size: 20px;
+      color: red;
+      cursor: pointer;
+    }
+  </style>
+  
+<script>
+    function addCertificate() {
+      const container = document.getElementById('certificates-container');
+  
+      const div = document.createElement('div');
+      div.className = 'certificate-item';
+  
+      const input = document.createElement('input');
+      input.type = 'text';
+      input.name = 'certificates';
+      input.placeholder = 'Enter certificate';
+      input.style.width = '300px';
+  
+      const btn = document.createElement('button');
+      btn.type = 'button';
+      btn.className = 'delete-btn';
+      btn.innerText = '×';
+      btn.onclick = function () {
+        deleteCertificate(btn);
+      };
+  
+      div.appendChild(input);
+      div.appendChild(btn);
+      container.appendChild(div);
+    }
+  
+    function deleteCertificate(button) {
+      button.parentElement.remove();
+    }
+  </script>
+  
+{% endblock %}

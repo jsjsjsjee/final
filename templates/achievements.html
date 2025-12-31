@@ -1,0 +1,12 @@
+{% extends 'base.html' %}
+{% block content %}
+<h1>Achievements</h1>
+{% for a in achievements %}
+    <div style="border:1px solid #ddd; padding:10px; margin-bottom:10px;">
+        <h3>{{ a.title }}</h3>
+        <p>{{ a.description }}</p>
+    </div>
+{% else %}
+    <p>No achievements yet.</p>
+{% endfor %}
+{% endblock %}

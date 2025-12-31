@@ -1,0 +1,40 @@
+{% extends 'base.html' %}
+{% block content %}
+<h1>Admin: Manage Achievements</h1>
+
+<h2>Add New Achievement</h2>
+<form method="POST">
+    <input type="hidden" name="action" value="add">
+    <input type="text" name="title" placeholder="Title" required>
+    <br><br>
+    <textarea name="description" placeholder="Description" required></textarea>
+    <br><br>
+    <button type="submit">Add</button>
+</form>
+
+<hr>
+
+<h2>Existing Achievements</h2>
+
+{% for a in achievements %}
+    <form method="POST" style="border:1px solid #ddd; padding:10px; margin-bottom:10px;">
+        <input type="hidden" name="id" value="{{ a.id }}">
+        
+        <!-- Edit fields -->
+        <input type="text" name="title" value="{{ a.title }}" required style="width:100%;">
+        <br><br>
+        <textarea name="description" required style="width:100%;">{{ a.description }}</textarea>
+        <br><br>
+
+        <!-- Edit button -->
+        <button type="submit" name="action" value="edit">Save</button>
+
+        <!-- Delete button -->
+        <button type="submit" name="action" value="delete"
+                onclick="return confirm('Are you sure you want to delete this achievement?')"
+                style="background:red; color:white;">Delete</button>
+    </form>
+{% else %}
+    <p>No achievements added yet.</p>
+{% endfor %}
+{% endblock %}

@@ -1,0 +1,228 @@
+{
+    "name": "Rushik Yadav",
+    "tagline": "Building Smart Solutions for Tomorrow | AI Enthusiast | Data Science Explorer ",
+    "about": "I am passionate about developing intelligent systems, working with real-world data, and exploring the potential of AI to solve meaningful problems. My interests include machine learning, deep learning, natural language processing, and building web applications. I enjoy learning through projects and staying up to date with the latest innovations in AI and tech.",
+    "skills": [
+        "Flask",
+        "Machine Learning",
+        "Python",
+        "HTML",
+        "CSS",
+        "JavaScript",
+        "Java",
+        "Front end",
+        "Bootstrap",
+        "PHP",
+        "Artificial Intelligence",
+        "Data Science",
+        "Web Development",
+        "Web Designing",
+        "Software skills",
+        "Software Development",
+        "Communication Skill",
+        "Interpersonal Skill",
+        "Team Work",
+        "Problem Solving",
+        "Decision Making"
+    ],
+    "projects": [
+        {
+            "title": "Search Engine",
+            "description": "A simple yet functional custom-built search engine that retrieves and ranks web content based on user queries using keyword matching and filtering.",
+            "link": "https://rkfndetect.onrender.com"
+        },
+        {
+            "title": "InfoSnap",
+            "description": "An intelligent information summarizer that fetches and displays concise data from various sources for quick insights with images.",
+            "link": "https://rushikinfo.onrender.com"
+        },
+        {
+            "title": "Weather Forecasting",
+            "description": "A real-time weather forecasting app using an external API to display current conditions, temperature, humidity, and forecasts by location.",
+            "link": "https://rushik-weather-dobc.onrender.com"
+        },
+        {
+            "title": "Currency Converter",
+            "description": "Converts values between global currencies using real-time exchange rates fetched from a currency API.",
+            "link": "https://rushik-cur-con.onrender.com"
+        },
+        {
+            "title": "Expense Tracker",
+            "description": "A responsive web app for tracking personal finances, allowing users to add, update, and categorize expenses.",
+            "link": "https://rushik-expense-track.onrender.com"
+        },
+        {
+            "title": "Aivra",
+            "description": "An AI-based virtual assistant for answering user queries and performing simple tasks using natural language processing.",
+            "link": "https://rushik-pers-chatbox.onrender.com"
+        },
+        {
+            "title": "Game Zone",
+            "description": "A mini game hub featuring 5 interactive games such as Tic Tac Toe, Hangman, Rock Paper Scissors, Memory Game, and Word Scramble.",
+            "link": "https://rushik-gamezone.onrender.com"
+        },
+        {
+            "title": "Style Letter Maker",
+            "description": "Generates stylized letters or text in various creative fonts and styles, ideal for cards, banners, posts, or headings.",
+            "link": "https://rushik-crte-letter.onrender.com"
+        },
+        {
+            "title": "Document Converter",
+            "description": "Converts documents between formats such as PDF, DOCX, and TXT, with drag-and-drop upload and download functionality.",
+            "link": "https://rushik-docs-convert.onrender.com"
+        },
+        {
+            "title": "URL Shortener",
+            "description": "Creates short and shareable URLs from long links with tracking capabilities for click count and redirection.",
+            "link": "https://rushik-urlshortener.onrender.com"
+        },
+        {
+            "title": "Library Book-Shelf",
+            "description": "A book management system where users can add, edit, or remove books and mark them as read/unread.",
+            "link": "https://rushik-libryshelf.onrender.com"
+        },
+        {
+            "title": "Language Translator",
+            "description": "Translates text between multiple languages using machine translation APIs with a clean, user-friendly interface.",
+            "link": "https://rushik-lan-translator.onrender.com"
+        },
+        {
+            "title": "HR-Dashboard",
+            "description": "An analytics dashboard for HR data visualization, including charts on gender diversity, headcount by department.",
+            "link": "https://rk-hr-dashboard-gvuj.onrender.com"
+        },
+        {
+            "title": "Projects - 1",
+            "description": "A bundle of basic calculator tools including EMI Calculator, Factorial, Even/Odd Checker, Arithmetic Calculator, Multiplication Table Generator, Greatest Number and more.",
+            "link": "https://rushik-pr.web.app"
+        },
+        {
+            "title": "C language Practicals",
+            "description": "A compilation of basic C language programs including conditionals, loops, switch cases, and mini projects like EMI Calculator and arithmetic operations.",
+            "link": "https://yadavrushikkumarbscit23010303031.on.drv.tw/website/"
+        },
+        {
+            "title": "Task Tracker",
+            "description": "A task tracking app that lets users create, update, and delete tasks with persistent local storage.",
+            "link": "https://rushik-tasktrk.onrender.com"
+        },
+        {
+            "title": "Notes",
+            "description": "A lightweight digital notebook for creating, editing, and deleting notes.",
+            "link": "https://rushik-notes.onrender.com"
+        },
+        {
+            "title": "BMI Calculator",
+            "description": "Calculates Body Mass Index based on user input for height and weight, with healthy range indicators.",
+            "link": "https://rushik-bmicalc.onrender.com"
+        },
+        {
+            "title": "HR Resume Portal",
+            "description": "A portal where HR managers can browse, filter, add job seekers resumes and shows different graphs for applicant data.",
+            "link": "https://rk-resume-tracker.onrender.com"
+        },
+        {
+            "title": "Love Alarm",
+            "description": "A location-based alert app inspired by the Love Alarm concept that notifies users if someone who likes them is nearby.",
+            "link": "https://luv-love-alarm.onrender.com"
+        },
+        {
+            "title": "Projects - 2",
+            "description": "A collection of handy utilities like Alarm Clock, Countdown Timer, Calculator, Notes, Random Color Generator, Luck Teller, Quote Generator, Mood Detector, Measurement Converter, and Age Calculator.",
+            "link": "https://rushik-projects.vercel.app"
+        },
+        {
+            "title": "Inventory Management System",
+            "description": "Tracks stock levels, sales, and product entries with a user interface for managing inventory efficiently.",
+            "link": "https://rky-inventory-mgmt.onrender.com"
+        },
+        {
+            "title": "Smart Restaurant Manager",
+            "description": "A web-based system for managing menu items, orders, and status in a restaurant environment.",
+            "link": "https://rk-greenleaf.onrender.com"
+        }
+    ],
+    "contact": {
+        "email": "rushikyadav06@gmail.com",
+        "linkedin": "https://www.linkedin.com/in/rushik-yadav-5941722a2",
+        "github": "https://github.com/johndoe",
+        "twitter": "https://twitter.com/johndoe"
+    },
+    "education": "B.Sc - (Artificial Intelligence and Data Science) (pursuing) , KN UNIVERSITY, Ahmedabad, Gujarat.",
+    "certificates": [
+        "Python And Flask Framework : Udemy",
+        "Crash Course on SQL : Great Learning",
+        "OOPs in Java : Great Learning",
+        "Data Structures in C : Great Learning",
+        "Coding Environment : Great Learning",
+        "Database Management System : Great Learning",
+        "Data Analysis using Excel : Great Learning",
+        "Introduction to Machine Learning : Great Learning",
+        "Front End Development - HTML, CSS, JavaScript : Great Learning",
+        "Crash Course on Data Structure and Algorithms in Java : Great Learning",
+        "Crash Course on Data Structure and Algorithms in C++ : Great Learning",
+        "Crash Course on Data Analytics : Great Learning",
+        "Preparing Data for Machine Learning : Great Learning",
+        "Python Project for Beginners : Great Learning",
+        "JavaScript for Beginners : Cursa",
+        "Introduction to Cybersecurity Awareness : HP LIFE | HP FOUNDATION ",
+        "Data Science and Analytics : HP LIFE | HP FOUNDATION",
+        "TCS ION Career Edge - Young Professional Course : TCS ION",
+        "Advanced Artificial Intelligence with Python : MindLuster",
+        "JavaScript 10 Projects in 10 Days Course : Udemy",
+        "Introduction to Cloud Computing : Simplilearn",
+        "Databases with Python : Udemy",
+        "2-Day AI Tools Workshop : be10x",
+        "Digital Skills - Artificial Intelligence : Accenture",
+        "Google Analytics Certification : Google ",
+        "Techquezt # 20 Ethical Hacking and Penetration Testing : Naukri Campus",
+        ""
+    ],
+    "achievements": [
+        {
+            "id": 1,
+            "title": "University Topper \u2013 First Year (Sem 1 & Sem 2)",
+            "description": "Achieved 1st rank in both Semester 1 and Semester 2 during the first year of B.Sc. (AI & DS), securing the top position in the university. Awarded a certificate and medal for outstanding academic performance."
+        },
+        {
+            "id": 2,
+            "title": "1st Rank \u2013 Semester 3",
+            "description": "Secured 1st position in Semester 3 as well, continuing academic excellence in the second year. Recognized with a certificate for this achievement."
+        },
+        {
+            "id": 3,
+            "title": "Internship \u2013 University Admission Counselor",
+            "description": "Completed a first-year internship at the university where I assisted in student outreach by making calls, providing counseling, and encouraging admissions. Gained communication and outreach skills."
+        },
+        {
+            "id": 4,
+            "title": "Internship \u2013 Python Developer at Vaxa Infotech",
+            "description": "Worked as a Python Developer during the second-year internship. Developed resume parsing logic, generated HRMS reports, and contributed to building a rich text editor. Gained hands-on experience in backend development and real-world project integration."
+        },
+        {
+            "id": 5,
+            "title": "Project Development & Web Deployment",
+            "description": "Designed and deployed several fully functional websites using technologies like Flask, HTML, CSS, and JavaScript. Built utility tools, content platforms, and management systems hosted online with responsive design."
+        },
+        {
+            "id": 6,
+            "title": "Participation \u2013 TechQuest 2.0 (Ethical Hacking & Penetration Testing)",
+            "description": "Participated in TechQuest #20 organized by Naukri Campus. Gained practical insights into cybersecurity, ethical hacking techniques, and penetration testing through hands-on sessions."
+        },
+        {
+            "id": 7,
+            "title": "Design Thinking Workshop \u2013 Fake News Detection",
+            "description": "Participated in a team-based Design Thinking workshop focused on the theme: \"Fake News and Its Detection.\" Collaborated to brainstorm and ideate technological solutions to address misinformation online."
+        },
+        {
+            "id": 8,
+            "title": "AINCAT \u2013 Certificate of Participation",
+            "description": "Secured an All India Rank of 6133 out of over 2 lakh participants in AINCAT (All India Naukri Campus Aptitude Test)\u2014a prestigious national-level exam recognizing top talent across India."
+        },
+        {
+            "id": 9,
+            "title": "TCS iON Career Edge \u2013 Young Professional",
+            "description": "Completed the TCS iON Career Edge program, strengthening communication skills, soft skills, business etiquette, and gaining valuable insights into artificial intelligence."
+        }
+    ]
+}
